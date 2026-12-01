@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tapp": {
+      "url": "https://app.tappgo.com/api/mcp"
+    }
+  }
+}

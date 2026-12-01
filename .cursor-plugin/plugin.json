@@ -1,0 +1,14 @@
+{
+  "name": "tapp",
+  "displayName": "Tapp",
+  "version": "1.0.0",
+  "description": "Manage your game studio's player messaging, Facebook and Instagram posts, broadcasts, widgets, Live Activities and analytics on Tapp, with every change previewed before it goes live.",
+  "author": {
+    "name": "Tapp",
+    "email": "lisa@tappgo.com"
+  },
+  "homepage": "https://app.tappgo.com/help/mcp",
+  "license": "MIT",
+  "keywords": ["tapp", "mcp", "games", "social media", "instagram", "facebook", "messaging", "live activities", "widgets", "analytics"],
+  "logo": "assets/logo.svg"
+}

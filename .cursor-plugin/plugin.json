@@ -8,7 +8,19 @@
     "email": "lisa@tappgo.com"
   },
   "homepage": "https://app.tappgo.com/help/mcp",
+  "repository": "https://github.com/TappRepos/tapp-cursor-plugin",
   "license": "MIT",
-  "keywords": ["tapp", "mcp", "games", "social media", "instagram", "facebook", "messaging", "live activities", "widgets", "analytics"],
+  "keywords": [
+    "tapp",
+    "mcp",
+    "games",
+    "social media",
+    "instagram",
+    "facebook",
+    "messaging",
+    "live activities",
+    "widgets",
+    "analytics"
+  ],
   "logo": "assets/logo.svg"
 }

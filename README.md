@@ -25,7 +25,7 @@ You need a Tapp account in an organization that uses Tapp. Disconnect at any tim
 
 ## For Cursor reviewers
 
-Test account: `review@tappgo.com`, a Google account (Tapp sign-in is Google or Microsoft only). Email lisa@tappgo.com for the password.
+Test account: `review@tappgo.com`, a Google account (Tapp sign-in is Google or Microsoft only). The password was sent to marketplace-publishing@cursor.com with the application; email lisa@tappgo.com if you need it again.
 
 1. In Cursor, use the [Add to Cursor](https://cursor.com/en/install-mcp?name=Tapp&config=eyJ1cmwiOiJodHRwczovL2FwcC50YXBwZ28uY29tL2FwaS9tY3AifQ%3D%3D) link and allow the install.
 2. In Cursor's MCP settings, choose **Connect** next to Tapp. On Tapp's sign-in page choose "Continue with Google" and sign in as `review@tappgo.com`.
